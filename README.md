@@ -19,11 +19,9 @@ I'm a computer science student and full-stack developer. I build React and Next.
 | :--- | :--- |
 | [QR Invitation System](https://invitaion-system.vercel.app/) | Sends QR invitations via WhatsApp and lets organizers scan them to check guests in. |
 | [Know Currency](https://know-currency-green.vercel.app/) | Converts currencies using live exchange rates. |
-| [Task Manager (source code)](https://github.com/m0hamed-Diaa/fullstack-nextjs-todos) | Lets users sign in with Google and manage their tasks. |
 | [Appliances Store](https://m0hamed-diaa.github.io/e-commerce-website/) | An online storefront for home appliances with a dark mode. |
 | [Personal Portfolio](https://mohamed-diaa.vercel.app/) | A collection of my projects and the services I offer. |
 | **Telegram Restaurant Ordering Bot** | Takes orders in Telegram and uses n8n to log them in Google Sheets. No public demo. |
-[26/12/2026 09:11 م] Instinct: ## Tech stack
 
 **Languages & markup**
 
