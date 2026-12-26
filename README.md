@@ -5,8 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mohamed-diaa.vercel.app/">Portfolio</a> ·
-  <a href="https://mohamed-diaa.vercel.app/">Contact</a>
+  <a href="https://mohamed-diaa.vercel.app/">Portfolio</a>
 </p>
 
 ## About me
