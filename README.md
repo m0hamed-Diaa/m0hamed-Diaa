@@ -1,4 +1,4 @@
-[26/12/2026 09:11 م] Instinct: <h1 align="center">Mohamed Diaa</h1>
+<h1 align="center">Mohamed Diaa</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=425&amp;lines=Software+Engineer;Full-Stack+Web+Developer;React+%26+Next.js" width="425" alt="Software Engineer · Full-Stack Web Developer · React &amp; Next.js" />
@@ -18,8 +18,8 @@ I'm a computer science student and full-stack developer. I build React and Next.
 | Project | What it does |
 | :--- | :--- |
 | [QR Invitation System](https://invitaion-system.vercel.app/) | Sends QR invitations via WhatsApp and lets organizers scan them to check guests in. |
-| [Know Currency](https://know-currency-green.vercel.app/) | Converts currencies using live exchange rates. |
 | [Appliances Store](https://m0hamed-diaa.github.io/e-commerce-website/) | An online storefront for home appliances with a dark mode. |
+| [Know Currency](https://know-currency-green.vercel.app/) | Converts currencies using live exchange rates. |
 | [Personal Portfolio](https://mohamed-diaa.vercel.app/) | A collection of my projects and the services I offer. |
 | **Telegram Restaurant Ordering Bot** | Takes orders in Telegram and uses n8n to log them in Google Sheets. No public demo. |
 
@@ -41,4 +41,4 @@ I'm a computer science student and full-stack developer. I build React and Next.
 
 ## Contact
 
-For freelance work or collaboration, [get in touch through my portfolio](https://mohamed-diaa.vercel.app/).
+For freelance work or collaboration, [get in touch through my portfolio](https://mohamed-diaa.vercel.app/)
